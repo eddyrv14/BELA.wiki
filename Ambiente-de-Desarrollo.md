@@ -5,4 +5,4 @@ Visual Studio del 2013 en adelante.
 MySQL Workbench 6.3 CE
 
 # Servidor Web
-??
+Windows Server 2012 Standard
