@@ -1,7 +1,7 @@
  Naming Conventions
 
- **Vamos a usar camelCase para variables locales
- **Vamos a usar PascalCasing para nombre de clases y nombre de metodos
+ **Vamos a usar camelCase para variables locales y parámetros.
+ **Vamos a usar PascalCasing para nombre de clases,nombre de métodos,constantes,propiedades e interfaces.
  **Usar el prefijo correcto para cada elemento UI
  -Label lbl
  -Text Box txt
