@@ -26,3 +26,41 @@ Commenting Conventions
  -Carpeta Js
  -Carpeta views
  -etc
+
+**Variables locales con asignación implícita de tipos
+
+
+**Commenting Conventions
+Los comentarios debe estar arriba de la línea de código a comentar.
+
+
+**Instrucciones try-catch y using en el control de excepciones
+Utilizacion de try catch para evitar la caída del programa en determinadas partes del código.
+
+*Control de eventos
+Utilizar expresiones lambda
+
+Convenciones de lenguaje
+Utilizacion del operador + para unir pequeñas cadenas de texto.
+
+**Seguridad
+Protección de acceso a los recursos
+No se utilizara la seguridad de acceso del código (CAS). 
+No se utilizará el código de confianza parcial. 
+No se utilizara .NET Remoting. 
+No se utilizara el modelo de objetos de componente distribuido (DCOM). 
+No se utilizara los formateadores binarios. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
