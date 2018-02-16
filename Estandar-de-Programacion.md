@@ -8,42 +8,42 @@
  -Button btn
  -etc
 
-###Layout Conventions
+### Layout Conventions
 
 **Escribe solo una declaración por línea
 **Escribe solo una sentencia por línea
 
-###Commenting Conventions
+###  Commenting Conventions
 
 **Coloque el comentario en una línea separada, no al final de una línea de código
 **Comience el texto del comentario con una letra mayúscula
 **Terminar texto de comentario con un punto
 **Inserte un espacio entre el delimitador de comentarios (//) y el texto del comentario
 
-###Project Files Structure
+###  Project Files Structure
 
  -Carpeta Js
  -Carpeta views
  -etc
 
-###Variables locales con asignación implícita de tipos
+###  Variables locales con asignación implícita de tipos
 
 Cuando el tipo exacto no sea importante y que el compilador se encargue de deducir el tipo de dato en tiempo de ejecucion
 
 
-###Instrucciones try-catch y using en el control de excepciones
+###  Instrucciones try-catch y using en el control de excepciones
 
 Utilizacion de try catch para evitar la caída del programa en determinadas partes del código.
 
-###Control de eventos
+###  Control de eventos
 
 Utilizar expresiones lambda
 
-###Convenciones de lenguaje
+###  Convenciones de lenguaje
 
 Utilizacion del operador + para unir pequeñas cadenas de texto.
 
-###Seguridad
+###  Seguridad
 
 Protección de acceso a los recursos
 
